@@ -1,0 +1,6 @@
+{
+  "name": "SmartSignal: Traffic Optimization System",
+  "description": "A smart traffic signal controller using greedy algorithms and graph-based modeling to optimize intersection flow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
